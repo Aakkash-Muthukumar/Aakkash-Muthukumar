@@ -113,15 +113,6 @@ Lately, I've been especially interested in:
 
 <br>
 
-```text
-$ cat philosophy.txt
-
-build it
-understand it
-break it
-make it better ✦
-```
-
 ---
 
 <div align="center">
